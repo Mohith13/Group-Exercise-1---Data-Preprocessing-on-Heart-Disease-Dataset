@@ -1,3 +1,10 @@
+Group Members:
+Mohith Paramesha
+Anish Gaware
+Keyur Choudhary
+Atharv Sawant
+
+
 We have chosen the Heart Disease Dataset for Data Preprocessing, it includes clinical and demographic information of patients and also includes both numerical and categorical attributes.
 HANDLING MISSING VALUES
 Convert target to 0 and 1 as the final result is No Cancer or Cancer
