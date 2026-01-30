@@ -1,8 +1,8 @@
 Group Members:
-Mohith Paramesha
-Anish Gaware
-Keyur Choudhary
-Atharv Sawant
+# Mohith Paramesha, 
+# Anish Gaware, 
+# Keyur Choudhary, 
+# Atharv Sawant
 
 
 We have chosen the Heart Disease Dataset for Data Preprocessing, it includes clinical and demographic information of patients and also includes both numerical and categorical attributes.
